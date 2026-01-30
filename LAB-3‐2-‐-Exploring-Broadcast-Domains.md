@@ -1,0 +1,1 @@
+- For this lab I first pinged google and analyzed the ICMP packets. After I pinged a partner's computer and watched the conversation in Wireshark. I took note of the destination and source MAC addressed in the reply and request packets and watched how they would swap when my partner pinged my computer. 
