@@ -1,4 +1,4 @@
-For this lab I subnetted a network in packet tracer. I has to connect 6 pc's to 3 separate switches and routers. I learned how to configure IP addresses and I configured the devices to have addresses within their own portion of the network. For example the pc's connected to the router 192.168.1.32/27 has the ip addresses of 192.168.1.33 and 192.168.1.62. 
+For this lab I subnetted a network in packet tracer. I has to connect 6 pc's to 3 separate switches and routers. I learned how to configure IP addresses and I configured the devices to have addresses within their own portion of the network. For example the pc's connected to the router 192.168.1.32/27 has the ip addresses of 192.168.1.33 and 192.168.1.62. I didn't run into any issues for this lab.
 
 Some configurations to remember for the terminal:
 Router>enable
