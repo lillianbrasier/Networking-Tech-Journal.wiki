@@ -1,5 +1,5 @@
 For this packet tracer lab I placed down and connected two switches with 6 PC's using the Copper Straight-Through
-cable. I then connected the two switches together using a Copper Cross-Over cable. After, I gave PC0 an IPv4 address and subnet mask before ping the ip address of 192.168.3.200. 
+cable. I then connected the two switches together using a Copper Cross-Over cable. After, I gave PC0 an IPv4 address and subnet mask before ping the ip address of 192.168.3.200. I didn't run into any issues for this lab.
 
 How do you deploy workstations and switches in Packet Tracer?
 - You can drag them or click and paste them from the device selection bar at the bottom to the workspace. 
