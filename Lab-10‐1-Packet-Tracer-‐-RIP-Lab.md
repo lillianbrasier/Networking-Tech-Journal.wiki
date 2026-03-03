@@ -4,3 +4,12 @@ The RIP configuration:
 * router rip
 * version 2
 * network xxx.xxx.xxx.xxx (should be the network the router your configuring is **connected** to)
+
+RIP packet: 
+
+Address family: Tells the receiving router which network layer protocol the corresponding information that follows belongs to. This ensures the proper routing and handling of the information. 
+Route tag: Provides extra information about the route. It is mainly used to differentiate external routes and internal RIP routes. 
+Network address: The destination IP.
+Subnet mask: The number that's sent alongside the IP address to determine the size of the network. 
+Next hop: The ip address of the next router the packet should be forwarded to. 
+Metric: This represents the hop count, but can be other things like packet loss, network delay, bandwidth, and speed of the path. 
