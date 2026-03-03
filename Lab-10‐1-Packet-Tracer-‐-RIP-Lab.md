@@ -13,3 +13,9 @@ RIP packet:
 * Subnet mask: The number that's sent alongside the IP address to determine the size of the network. 
 * Next hop: The ip address of the next router the packet should be forwarded to. 
 * Metric: This represents the hop count, but can be other things like packet loss, network delay, bandwidth, and speed of the path. 
+
+IGP is used to refer to the process running on routers inside an organization’s network. Uses RIPv2, OSPF, ISIS.
+EGP is used to refer to the process running between routers bordering directly connected ISP networks. Used to convey routing information between Organizations. Uses BGP (Border Gateway Protocol).
+
+<img width="556" height="477" alt="image" src="https://github.com/user-attachments/assets/170fa56a-f21f-4341-92ae-4334b20dab62" />
+
