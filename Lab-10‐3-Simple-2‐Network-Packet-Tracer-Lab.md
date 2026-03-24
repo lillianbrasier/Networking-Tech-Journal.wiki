@@ -1,0 +1,3 @@
+For this lab I configured a local network and tried out the simulation mode. I got to see how a laptop on a browser requested information from a server. I could see the packets and I clicked and examined an HTTP packet. After I saved the configuration inside the router with 'write memory' and turned the router off. I had no issues completing this lap. Here are some relevant commands: 
+
+* write memory
