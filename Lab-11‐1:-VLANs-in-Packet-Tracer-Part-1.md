@@ -9,4 +9,5 @@ For this lab I got to configure 3 VLANs on a network. Each switch needed to be c
 * Switch(config-vlan)# name ACT
 
 Diagram of network: 
+
 <img width="712" height="392" alt="image" src="https://github.com/user-attachments/assets/d904972f-8b02-4689-98fa-c5722b827418" />
