@@ -17,7 +17,7 @@
 * None.
 
 **whether another approach would have been better and/or did you combine methods for challenge 1:**
-* Challenge 1 was easy because in this instance because its packet tracer the only real issues could have either the IP configuration or router configuration. If this had been a real world scenario there might have been hardware issues. I used the spot-the-differences approach to see the default gateway for the skiff laptop had no default gateway so the router dropped its packets.
+* I used the spot-the-differences approach to see that the default gateway for the skiff laptop had not been configured so the router dropped its packets. Overall, challenge 1 was easy because I figured the issue was either an IP or router misconfiguration. If this had been a real world scenario there might have been hardware issues which I didn't have to account for. 
 
 # Challenge 2
 
@@ -27,7 +27,8 @@
 
 
 **Troubleshooting steps for challenge 2:**
-* Step 1: I checked the configuration on F0/1 and noticed it hadn't been configured or turned on. I configured it and turned it on.
+* Step 1: I checked the configuration on F0/1 and noticed it hadn't been configured or turned on. 
+* Step 2: I configured it and turned it on.
 
 <img width="1030" height="385" alt="image" src="https://github.com/user-attachments/assets/d0970dbc-5bd4-4a2c-939e-0714d69ead9e" />
 
@@ -38,25 +39,26 @@
 * None.
 
 **whether another approach would have been better and/or did you combine methods for challenge 2:**
-* I used the spot-the-differences approach to see the F0/1 for the router had not been configured. Challenge 2 was easy enough because packet tracer shows you red triangles when wires can't process information between devices. I didn't need to think to difficultly here or combine any complex troubleshooting methods. 
+* I used the spot-the-differences approach to see the F0/1 for the router had not been configured when comparing it to Fa0/0. overall, challenge 2 was easy enough because packet tracer shows you red triangles when wires can't send information between devices. I didn't need to think to difficultly here as I immediately knew it was an issue with the router. 
 
 # Challenge 3
 
-**Screenshot of successful ping between the 10.10.10.0/24 and 20.20.20.0/24 network PC's **
+**Screenshot of successful ping between the 10.10.10.0/24 and 20.20.20.0/24 network PC's**
 
 <img width="663" height="972" alt="image" src="https://github.com/user-attachments/assets/103aeb7a-265b-43e4-b24b-05bfb598c800" />
 
 **Troubleshooting steps for challenge 3:**
-* Step 1: I disconnected the switches from the router ports and realized they had been incorrectly swapped I swapped them back and everything worked.
+* Step 1: I disconnected the switches from the router ports and realized they had been incorrectly swapped
+* Step 2: I swapped them back and everything worked.
 
 **Description of any issues I encountered for challenge 3:**
-* The only issue was that the switches were connected to the wrong router ports. (F0/0 was connected to 20.20.20.1 LAN) (F0/1 was connected to 10.10.10.1 LAN).
+* The only issue was that the switches were connected to the wrong router ports. (Fa0/0 was connected to 20.20.20.1 LAN and not Fa0/1) (Fa0/1 was connected to 10.10.10.1 LAN and not Fa0/0).
 
 **Mistakes I made for challenge 3:**
 * None.
 
 **whether another approach would have been better and/or did you combine methods for challenge 2:**
-* I used the Bottom-Up Approach to see the switches were connected to the wrong router ports. I went with this method only because I figured it wouldn't be a IP configuration or router configuration issue as the last challenged incorporated those issues. I could have used the divide-and-conquer approach as that would have eventually lead me to hardware issues. 
+* I used the Bottom-Up Approach which lead me to see the switches were connected to the wrong router ports. I went with this method only because I figured it wouldn't be a IP configuration or router configuration issue as the last challenged incorporated those. I could have used the divide-and-conquer approach as that would have eventually lead me to hardware issues and incorrect connect ports. 
 
 
 # Challenge 4
@@ -67,8 +69,8 @@
 
 **Troubleshooting steps for challenge 4:**
 * Step 1: I pinged each device with every other device, starting with the routers
-* Step 2: I notice the pings would fail with either Router3 or 192.168.10.192 LAN trying to ping Router1 or 192.168.10.0 LAN.
-* Step 3: I static routed both routers to the other LAN. Success! 
+* Step 2: I notice the pings would fail with when Router3 or the 192.168.10.192 LAN tried to ping Router1 or the 192.168.10.0 LAN.
+* Step 3: I statically routed both routers to the other LAN. Success! 
 
 Router1
 
@@ -87,7 +89,7 @@ Router3
 * None. I never made any incorrect static routes.
 
 **whether another approach would have been better and/or did you combine methods for challenge 4:**
-* For this challenge I used the The follow-the-path. I pinged each device together and by doing this I figured out my issue was amongst router1 and router3.
+* For this challenge I used the The follow-the-path approach. I pinged each device together and by doing this I followed the path and figured out my issue was amongst router1 and router3.
 
 # Challenge 5
 
@@ -97,7 +99,7 @@ Router3
 
 **Troubleshooting steps for challenge 5:**
 * Step 1: I checked each device and what interface they were connected to.
-* Step 2: I labled each device with their interface connection to the switch
+* Step 2: I labeled each device with their interface connection to the switch
 * Step 3: I made Fa0/15 a switchport access vlan 20 for guest and Fa0/2 switchport access vlan 10 for Clinic
 
 Clinic Fa0/2
