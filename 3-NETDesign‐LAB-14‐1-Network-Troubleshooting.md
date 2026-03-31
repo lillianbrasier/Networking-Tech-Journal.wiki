@@ -69,20 +69,28 @@ I used the Bottom-Up Approach to see the switches were connected to the wrong ro
 
 **Screenshot of successful ping between PC1 and PC2**
 
-<img width="482" height="251" alt="image" src="https://github.com/user-attachments/assets/3f57103f-276a-4096-8333-816f90e268b8" />
+<img width="593" height="407" alt="image" src="https://github.com/user-attachments/assets/32d55ca7-7bee-4a1b-9de4-672f62a8b1cc" />
+
+**Troubleshooting steps for challenge 4:**
+* Step 1: I pinged each device with every other device, starting with the routers
+* Step 2: I notice the pings would fail with either Router3 or 192.168.10.192 LAN trying to ping Router1 or 192.168.10.0 LAN.
+* Step 3: I static routed both routers to the other LAN. Success! 
+
+Router1
+<img width="583" height="97" alt="image" src="https://github.com/user-attachments/assets/5f40a878-e9b1-40cd-b283-c1aa4d3eba57" />
 
 
-**Troubleshooting steps for challenge 1:**
-I used the spot-the-differences approach to see the default gateway for the skiff laptop had no default gateway so the router dropped its packets.
-* Step 1: I checked the IP Configuration 
+Router3
+<img width="612" height="65" alt="image" src="https://github.com/user-attachments/assets/f12e0eb7-6bc5-4848-80a9-5354017fb978" />
 
-<img width="1020" height="425" alt="image" src="https://github.com/user-attachments/assets/d5af56f0-fc56-4115-b149-beeea4bd65e4" />
 
 **Description of any issues I encountered for challenge 1:**
-* The only issue was that the skiff laptop had no default gateway. 
+* I had no issues aside from a few syntax errors while trying to static route. 
 
 **Mistakes I made for challenge 1:**
-* None.
+* None. I never made any incorrect static routes.
 
 **whether another approach would have been better and/or did you combine methods for challenge 1:**
-* Challenge 1 was easy because in this instance because its packet tracer the only real issues could have either the IP configuration or router configuration. If this had been a real world scenario there might have been hardware issues. 
+* For this challenge I used the The follow-the-path. I pinged each device together and by doing this I figured out my issue was amongst router1 and router3.
+
+
