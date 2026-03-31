@@ -65,9 +65,9 @@ I used the Bottom-Up Approach to see the switches were connected to the wrong ro
 * I could have used the divide-and-conquer approach as that would have eventually lead me to hardware issues. I used The bottom-up approach combined with basic process of elimination. 
 
 
-# Challenge 1
+# Challenge 4
 
-**Screenshot of successful ping between Foster Laptop and Skiff Laptop**
+**Screenshot of successful ping between PC1 and PC2**
 
 <img width="482" height="251" alt="image" src="https://github.com/user-attachments/assets/3f57103f-276a-4096-8333-816f90e268b8" />
 
