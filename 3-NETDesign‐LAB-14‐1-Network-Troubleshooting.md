@@ -71,10 +71,12 @@
 * Step 3: I static routed both routers to the other LAN. Success! 
 
 Router1
+
 <img width="583" height="97" alt="image" src="https://github.com/user-attachments/assets/5f40a878-e9b1-40cd-b283-c1aa4d3eba57" />
 
 
 Router3
+
 <img width="612" height="65" alt="image" src="https://github.com/user-attachments/assets/f12e0eb7-6bc5-4848-80a9-5354017fb978" />
 
 
