@@ -80,13 +80,41 @@ Router3
 <img width="612" height="65" alt="image" src="https://github.com/user-attachments/assets/f12e0eb7-6bc5-4848-80a9-5354017fb978" />
 
 
-**Description of any issues I encountered for challenge 1:**
+**Description of any issues I encountered for challenge 4:**
 * I had no issues aside from a few syntax errors while trying to static route. 
 
-**Mistakes I made for challenge 1:**
+**Mistakes I made for challenge 4:**
 * None. I never made any incorrect static routes.
 
-**whether another approach would have been better and/or did you combine methods for challenge 1:**
+**whether another approach would have been better and/or did you combine methods for challenge 4:**
 * For this challenge I used the The follow-the-path. I pinged each device together and by doing this I figured out my issue was amongst router1 and router3.
 
+# Challenge 5
 
+**Screenshot of successful ping between Clinic PC 1 and Guest Laptop 2**
+
+<img width="541" height="427" alt="image" src="https://github.com/user-attachments/assets/4cc47289-735c-4b4a-b1d1-339a72870a5b" />
+
+**Troubleshooting steps for challenge 5:**
+* Step 1: I checked each device and what interface they were connected to.
+* Step 2: I labled each device with their interface connection to the switch
+* Step 3: I made Fa0/15 a switchport access vlan 20 for guest and Fa0/2 switchport access vlan 10 for Clinic
+
+Clinic Fa0/2
+
+<img width="433" height="75" alt="image" src="https://github.com/user-attachments/assets/6831e60e-52b3-49e2-a0c8-ef531e8c4986" />
+
+
+Guest Fa0/15
+
+<img width="377" height="63" alt="image" src="https://github.com/user-attachments/assets/26031a20-4ddd-43ee-958d-1ec17eccb2ea" />
+
+
+**Description of any issues I encountered for challenge 5:**
+* The switchports for the VLAN needed to be set up so that the devices could communicate. 
+
+**Mistakes I made for challenge 5:**
+* None.
+
+**whether another approach would have been better and/or did you combine methods for challenge 5:**
+* I used Bottom-Up Approach. The first thing I did was check the interfaces of the switches. I remembered doing the other VLAN lab previously and how important the access ports are when creating a successful VLAN network.  
