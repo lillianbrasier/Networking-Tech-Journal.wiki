@@ -52,9 +52,6 @@
 **Description of any issues I encountered for challenge 3:**
 * The only issue was that the switches were connected to the wrong router ports. (F0/0 was connected to 20.20.20.1 LAN) (F0/1 was connected to 10.10.10.1 LAN).
 
-**Description of any issues I encountered for challenge 3:**
-* The biggest issue for me was trying to figure out what the problem was through process of elimination. 
-
 **Mistakes I made for challenge 3:**
 * None.
 
