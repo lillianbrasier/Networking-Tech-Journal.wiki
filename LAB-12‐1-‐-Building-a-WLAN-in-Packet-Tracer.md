@@ -3,7 +3,7 @@
 <img width="752" height="468" alt="image" src="https://github.com/user-attachments/assets/94f6abb2-fa24-4fab-984e-f0b04063c80e" />
 
 
-/n
+
 **Step 2: I set the IP address to the Wireless Router’s LAN address and the subnet mask. After, I enable the DHCP server.**
 
 <img width="756" height="205" alt="image" src="https://github.com/user-attachments/assets/61dad602-5dae-49a4-b1f3-c97c2ad7bb83" />
