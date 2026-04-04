@@ -52,6 +52,22 @@ Step 10: I configured router0, FastEthernet0/1
 <img width="846" height="521" alt="image" src="https://github.com/user-attachments/assets/f199a0bc-9ead-4ec2-ac55-46aeb7c98715" />
 
 
-Step 11:
+Step 11: I configured the web server.
+
+<img width="1046" height="357" alt="image" src="https://github.com/user-attachments/assets/4e3d9b76-6ad7-4911-b456-b33cb6d9147c" />
+
+
+Step 12: I connected the web server to the router with a crossover cable
+
+<img width="626" height="546" alt="image" src="https://github.com/user-attachments/assets/ecc2db04-8b71-47b7-85b2-da2ef73c36f1" />
+
+
+Step 13: I configured router0, FastEthernet0/0
+
+<img width="1037" height="586" alt="image" src="https://github.com/user-attachments/assets/3538eec4-7ceb-4e72-92bd-f9d90cb1dc54" />
+
+
+
+
 
 
