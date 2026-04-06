@@ -9,9 +9,17 @@ Routing
   * Switching tables: Operates at Layer 2 and is used to map MAC addresses to physical ports within a LAN.
   * Routing tables: Operates at Layer 3 and is used to determine the best path to send data packets between different networks, using IP addresses. Lists associated metrics (distances) with some routes. 
 
-Contents of a routing table
+* Contents of a routing table
+  * Destination Network Addresses: Where packet is going.
+  * Next Hop/Gateway: The next router's IP address the packet gets forwarded too. 
+  * Interface: The outgoing interface used to send the packet. (eth0)
+  * Metric/Cost: The value assigned to each route to indicate a preferred path. Lower values are higher priority. 
+  * Routing protocols: OSPF, EIGRP, BGP, RIP
 
-Static vs Dynamic Routing
+* Static vs Dynamic Routing
+  * Static: Manually configured.
+  * Dynamic: Learn and update routes automatically
+  
 
 General config steps for static routing (do not need to memorize commands)
 
