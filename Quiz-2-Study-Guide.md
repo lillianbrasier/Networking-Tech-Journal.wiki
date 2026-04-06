@@ -10,28 +10,39 @@ Routing
   * Routing tables: Operates at Layer 3 and is used to determine the best path to send data packets between different networks, using IP addresses. Lists associated metrics (distances) with some routes. 
 
 * Contents of a routing table
-  * Destination Network Addresses: Where packet is going.
-  * Next Hop/Gateway: The next router's IP address the packet gets forwarded too. 
-  * Interface: The outgoing interface used to send the packet. (eth0)
+  *  Subnet Mask: The subnet mask for that network – so it knows how many bits are in the Net ID
+  * Next Hop: IP address of a neighboring router it can send the packet it to to reach the network
+  *  Interface: Which of the routers own physical interfaces it can send the packet out of to reach the Next Hop (eth0)
   * Metric/Cost: The value assigned to each route to indicate a preferred path. Lower values are higher priority. 
   * Routing protocols: OSPF, EIGRP, BGP, RIP
 
 * Static vs Dynamic Routing
   * Static: Manually configured.
   * Dynamic: Learn and update routes automatically
-  
 
-General config steps for static routing (do not need to memorize commands)
+* General config steps for static routing (do not need to memorize commands)
+  * ip route 192.168.30.0 (network your trying to route to) 255.255.255.0 (subnet of network your trying to route to) 10.10.20.2 (Next hop)
 
-Benefits of Dynamic Routing
+* Benefits of Dynamic Routing
+  * Adaptability: Automatically adapts to changes whereas static routing needs new manual ip routes on all routers.
+  * Configuration: Easier to set up and maintain.
 
-Routing Protocols as a Protocol
+* Routing Protocols as a Protocol
+  * Routing protocols: A set of rules routers use to exchange information and dynamically choose the best paths to transmit data. 
 
-IGP vs EGP
+* IGP vs EGP
+  * Interior Gateway Protocols (IGP): A networking protocol used to refer to the process running on routers inside an organization’s network.
+    * (OSPF, EIGRP, RIP)
+  * Exterior Gateway Protocol (EGP): A routing protocol used to refer to the process running between routers bordering directly connected ISP networks.
+    * BGP (Border Gateway Protocol)
 
-Distance Vector vs. Link State
+* Distance Vector vs. Link State
+  * Distance Vector: A protocol used for routers to determine the best path for packets based on distance (how many hops away) and vector (which direction/next hop router to take). Routers will share there routing tables with only their direct neighbors periodically. 
+  * Link State: A routing method where routers will act as a mapmaker, building a complete map of a networks topology. Instead of just asking for directions from neighbors, every router shares its local connection status (links) with all others. 
 
-RIPv2 general description of how it works
+* RIPv2 general description of how it works
+  * RIPv2: A routing protocol used to determine the best network path for packets based on hop count (maximum 15). 
+
 
 RIPv2 general description of how to configure
 
