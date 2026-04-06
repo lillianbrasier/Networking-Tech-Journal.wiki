@@ -1,10 +1,13 @@
-Topics to Study:
+Routing
 
-* Routing
+* Broadcast Domains and the Need for Routing
+  * Broadcast Domains: The area in which a single broadcast message reaches. Usually devices connected to the same switch or VLAN. 
+  * The need for routing: Divides large computer segments into smaller segments. Routers block broadcast traffic to help improve security and prevent the network from slowing down. 
 
-  * Broadcast Domains and the Need for Routing
 
-Difference between switching and routing tables
+* Difference between switching and routing tables
+  * Switching tables: Operates at Layer 2 and is used to map MAC addresses to physical ports within a LAN.
+  * Routing tables: Operates at Layer 3 and is used to determine the best path to send data packets between different networks, using IP addresses. Lists associated metrics (distances) with some routes. 
 
 Contents of a routing table
 
