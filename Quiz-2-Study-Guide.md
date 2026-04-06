@@ -2,7 +2,7 @@ Topics to Study:
 
 * Routing
 
-* * Broadcast Domains and the Need for Routing
+  * Broadcast Domains and the Need for Routing
 
 Difference between switching and routing tables
 
