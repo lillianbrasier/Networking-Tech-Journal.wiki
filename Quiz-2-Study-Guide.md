@@ -66,17 +66,26 @@
   * Access Ports: Connects end devices (PC, Laptop, Printer) to a single VLAN.
   * Trunk Ports: Connects switches and or routers to carry traffic for VLANs.
 
-Wireless Networking
-  * 
+# Wireless Networking
 
-Benefits of Wireless Networks
+* Benefits of Wireless Networks
+  * Mobility: Users can move more freely without physical connections
+  * Flexibility: Businesses can expand their offices without worrying about cables.
+  * Cost: Reduced infrastructure costs
 
-802.11 Wireless Standards
+* 802.11 Wireless Standards
 
-Access Point
+<img width="922" height="316" alt="image" src="https://github.com/user-attachments/assets/bedc3c19-5702-4f83-9764-fa99ef3875f2" />
 
-SSID
 
-WI-FI Channels
+* Access Point
+  * A networking device that acts as a bridge between a wired and wireless network, creating a wireless local area network (WLAN).
 
-WI-FI Security (WPA2)
+* SSID (Service Set Identifier)
+  * The unique name of a Wi-Fi network that is used to connect devices to the correct wireless access point.
+
+* WI-FI Channels
+  * sub-bands within the 2.4 GHz, 5 GHz, or 6 GHz frequencies that routers use to transmit data. (1, 6, 11 for 2.4 GHz)
+
+* WI-FI Security (WPA2)
+  * A security protocol for wireless networks that mandates Advanced Encryption Standard (AES) encryption. Securely confirms the client and Access Point (AP) hold the correct key without sending the password itself.
