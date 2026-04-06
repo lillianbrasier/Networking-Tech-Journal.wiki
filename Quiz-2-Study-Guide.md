@@ -75,7 +75,7 @@
 
 * 802.11 Wireless Standards
 
-<img width="922" height="316" alt="image" src="https://github.com/user-attachments/assets/bedc3c19-5702-4f83-9764-fa99ef3875f2" />
+<img width="916" height="243" alt="image" src="https://github.com/user-attachments/assets/40244a8e-7426-4133-a5dc-ffe773a37333" />
 
 
 * Access Point
