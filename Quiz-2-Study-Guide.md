@@ -79,7 +79,7 @@
 
 <img width="912" height="511" alt="image" src="https://github.com/user-attachments/assets/b84a1d64-32db-4b3d-a999-ca69579dc994" />
 
-* Access Point
+* Access Point (transceiver)
   * A networking device that acts as a bridge between a wired and wireless network, creating a wireless local area network (WLAN).
 
 * SSID (Service Set Identifier)
