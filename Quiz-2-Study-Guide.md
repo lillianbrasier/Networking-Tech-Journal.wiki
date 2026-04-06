@@ -1,4 +1,4 @@
-Routing
+# Routing
 
 * Broadcast Domains and the Need for Routing
   * Broadcast Domains: The area in which a single broadcast message reaches. Usually devices connected to the same switch or VLAN. 
@@ -44,19 +44,30 @@ Routing
   * RIPv2: A routing protocol used to determine the best network path for packets based on hop count (maximum 15). 
 
 
-RIPv2 general description of how to configure
+* RIPv2 general description of how to configure
+  * enable
+  * configure terminal
+  * router rip
+  * version 2
+  * network (network address)
 
-VLANs
+# VLANs
 
-Definition of VLAN
+* Definition of VLAN
+  * VLAN: Operates at Layer 2. A VLAN is the segmentation of a physical network where devices are grouped into distinct broadcast domains. 
 
-Benefits of VLANs
+* Benefits of VLANs
+  * Security: Only devices connected to a single VLAN can communicate with each other
 
-VLANs and layer 3
+* VLANs and layer 3
+  * Switch: A single interface on a switch acts as a default gateway for a specific VLAN, enabling IP routing between VLANs.
 
-Access vs Trunk Ports
+* Access vs Trunk Ports
+  * Access Ports: Connects end devices (PC, Laptop, Printer) to a single VLAN.
+  * Trunk Ports: Connects switches and or routers to carry traffic for VLANs.
 
 Wireless Networking
+  * 
 
 Benefits of Wireless Networks
 
