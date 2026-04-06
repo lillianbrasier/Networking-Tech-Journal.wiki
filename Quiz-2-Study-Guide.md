@@ -77,6 +77,7 @@
 
 <img width="916" height="243" alt="image" src="https://github.com/user-attachments/assets/40244a8e-7426-4133-a5dc-ffe773a37333" />
 
+<img width="912" height="511" alt="image" src="https://github.com/user-attachments/assets/b84a1d64-32db-4b3d-a999-ca69579dc994" />
 
 * Access Point
   * A networking device that acts as a bridge between a wired and wireless network, creating a wireless local area network (WLAN).
